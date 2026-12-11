@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340" role="img" aria-label="GYANOMIRAI Deterministic Skill-Gap and 4-Phase Roadmap Pipeline">
+  <defs>
+    <linearGradient id="pipeBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#07152e"/>
+      <stop offset="55%" stop-color="#0a2042"/>
+      <stop offset="100%" stop-color="#0d3b3e"/>
+    </linearGradient>
+    <linearGradient id="conduitGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#8fd3f4"/>
+      <stop offset="50%" stop-color="#f5e642"/>
+      <stop offset="100%" stop-color="#ff6b1a"/>
+    </linearGradient>
+    <filter id="nodeShadow" x="-15%" y="-15%" width="140%" height="150%">
+      <feDropShadow dx="0" dy="14" stdDeviation="10" flood-color="#030a18" flood-opacity="0.55"/>
+    </filter>
+    <clipPath id="pipeClip">
+      <rect x="0" y="0" width="1200" height="340" rx="22"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#pipeClip)">
+    <rect x="0" y="0" width="1200" height="340" fill="url(#pipeBg)"/>
+
+    <!-- Subtle perspective grid -->
+    <g stroke="#8fd3f4" stroke-opacity="0.08" stroke-width="1">
+      <path d="M0 70 H1200 M0 140 H1200 M0 210 H1200 M0 280 H1200"/>
+      <path d="M150 0 V340 M300 0 V340 M450 0 V340 M600 0 V340 M750 0 V340 M900 0 V340 M1050 0 V340"/>
+    </g>
+
+    <!-- Header bar -->
+    <text x="48" y="46" font-family="ui-monospace, monospace" font-size="13" font-weight="700" letter-spacing="2.4" fill="#f5e642">
+      DETERMINISTIC ENGINE ARCHITECTURE · ZERO BLACK-BOX ML
+    </text>
+
+    <!-- Glowing 3D Data Conduit Line -->
+    <path d="M180 185 H1030" stroke="url(#conduitGrad)" stroke-width="6" stroke-linecap="round" opacity="0.35"/>
+    <path d="M180 185 H1030" stroke="url(#conduitGrad)" stroke-width="2.5" stroke-dasharray="14 14" stroke-linecap="round">
+      <animate attributeName="stroke-dashoffset" from="0" to="-56" dur="1.4s" repeatCount="indefinite"/>
+    </path>
+
+    <!-- Stage 1: User Profile & Skills (Glacier Blue) -->
+    <g transform="translate(48, 86)" filter="url(#nodeShadow)">
+      <rect x="0" y="8" width="236" height="194" rx="18" fill="#5da6cb"/>
+      <rect x="0" y="0" width="236" height="194" rx="18" fill="#e6f4fb" stroke="#0a1e3d" stroke-width="2"/>
+      <rect x="18" y="18" width="84" height="24" rx="6" fill="#0a1e3d"/>
+      <text x="30" y="34" font-family="ui-monospace, monospace" font-size="11" font-weight="700" fill="#f5e642">01 · INPUT</text>
+      <text x="18" y="72" font-family="system-ui, sans-serif" font-size="19" font-weight="800" fill="#0a1e3d">Skill Matrix</text>
+      <text x="18" y="96" font-family="system-ui, sans-serif" font-size="12.5" fill="#2c4b74">Self-assessed levels (0–5)</text>
+      <text x="18" y="114" font-family="system-ui, sans-serif" font-size="12.5" fill="#2c4b74">+ weekly study hours</text>
+      <!-- Mini progress bars -->
+      <rect x="18" y="138" width="200" height="10" rx="5" fill="#b9d7ea"/>
+      <rect x="18" y="138" width="144" height="10" rx="5" fill="#0a1e3d"/>
+      <rect x="18" y="158" width="200" height="10" rx="5" fill="#b9d7ea"/>
+      <rect x="18" y="158" width="96" height="10" rx="5" fill="#bcae17"/>
+    </g>
+
+    <!-- Stage 2: Weighted Scoring Matrix (Lemon) -->
+    <g transform="translate(334, 86)" filter="url(#nodeShadow)">
+      <rect x="0" y="8" width="244" height="194" rx="18" fill="#bcae17"/>
+      <rect x="0" y="0" width="244" height="194" rx="18" fill="#f5e642" stroke="#0a1e3d" stroke-width="2"/>
+      <rect x="18" y="18" width="98" height="24" rx="6" fill="#0a1e3d"/>
+      <text x="29" y="34" font-family="ui-monospace, monospace" font-size="11" font-weight="700" fill="#ffffff">02 · SCORE</text>
+      <text x="18" y="72" font-family="system-ui, sans-serif" font-size="19" font-weight="800" fill="#0a1e3d">Match Engine</text>
+      <text x="18" y="102" font-family="ui-monospace, monospace" font-size="12" font-weight="700" fill="#0a1e3d">A = min(cur / target, 1)</text>
+      <text x="18" y="124" font-family="ui-monospace, monospace" font-size="12" font-weight="700" fill="#0a1e3d">Score = Σ(w·A)/Σw × 100</text>
+      <rect x="18" y="144" width="208" height="32" rx="8" fill="#0a1e3d"/>
+      <text x="30" y="164" font-family="ui-monospace, monospace" font-size="11.5" font-weight="700" fill="#f5e642">GAP = w × (1 − A)</text>
+    </g>
+
+    <!-- Stage 3: DFS Prerequisite Resolver (Deep Teal & Cream) -->
+    <g transform="translate(628, 86)" filter="url(#nodeShadow)">
+      <rect x="0" y="8" width="240" height="194" rx="18" fill="#082426"/>
+      <rect x="0" y="0" width="240" height="194" rx="18" fill="#f6f1e4" stroke="#0d3b3e" stroke-width="2"/>
+      <rect x="18" y="18" width="94" height="24" rx="6" fill="#0d3b3e"/>
+      <text x="29" y="34" font-family="ui-monospace, monospace" font-size="11" font-weight="700" fill="#ff9f5a">03 · GRAPH</text>
+      <text x="18" y="72" font-family="system-ui, sans-serif" font-size="19" font-weight="800" fill="#0d3b3e">DFS Ordering</text>
+      <text x="18" y="98" font-family="system-ui, sans-serif" font-size="12.5" fill="#2d5254">Inserts prerequisites before</text>
+      <text x="18" y="116" font-family="system-ui, sans-serif" font-size="12.5" fill="#2d5254">dependent target skills.</text>
+      <!-- Mini DAG graphic -->
+      <circle cx="42" cy="158" r="11" fill="#0d3b3e"/>
+      <line x1="53" y1="158" x2="104" y2="158" stroke="#0d3b3e" stroke-width="2.5"/>
+      <circle cx="115" cy="158" r="11" fill="#ff6b1a"/>
+      <line x1="126" y1="158" x2="177" y2="158" stroke="#0d3b3e" stroke-width="2.5"/>
+      <circle cx="188" cy="158" r="11" fill="#0d3b3e"/>
+    </g>
+
+    <!-- Stage 4: 4-Phase Roadmap (Bright Orange & Navy) -->
+    <g transform="translate(918, 86)" filter="url(#nodeShadow)">
+      <rect x="0" y="8" width="234" height="194" rx="18" fill="#b84205"/>
+      <rect x="0" y="0" width="234" height="194" rx="18" fill="#ff6b1a" stroke="#ffffff" stroke-width="1.5"/>
+      <rect x="18" y="18" width="100" height="24" rx="6" fill="#0a1e3d"/>
+      <text x="28" y="34" font-family="ui-monospace, monospace" font-size="11" font-weight="700" fill="#f5e642">04 · OUTPUT</text>
+      <text x="18" y="72" font-family="system-ui, sans-serif" font-size="19" font-weight="800" fill="#ffffff">4-Phase Plan</text>
+      <text x="18" y="102" font-family="system-ui, sans-serif" font-size="12.5" font-weight="700" fill="#fff7ef">1. Foundation</text>
+      <text x="18" y="122" font-family="system-ui, sans-serif" font-size="12.5" font-weight="700" fill="#fff7ef">2. Core Skills</text>
+      <text x="18" y="142" font-family="system-ui, sans-serif" font-size="12.5" font-weight="700" fill="#fff7ef">3. Practical Project (30h)</text>
+      <text x="18" y="162" font-family="system-ui, sans-serif" font-size="12.5" font-weight="700" fill="#fff7ef">4. Career Prep (12h)</text>
+    </g>
+
+    <!-- Moving signal orbs along conduit -->
+    <circle cx="180" cy="185" r="6" fill="#ffffff">
+      <animate attributeName="cx" values="284; 334; 578; 628; 868; 918" dur="3.6s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;1;1;1;1;0" dur="3.6s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+</svg>

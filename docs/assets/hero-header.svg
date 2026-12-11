@@ -1,0 +1,180 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" width="1200" height="420" role="img" aria-label="GYANOMIRAI — Your future, thoughtfully built">
+  <defs>
+    <linearGradient id="glacierBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f3fafe"/>
+      <stop offset="55%" stop-color="#e4f3fb"/>
+      <stop offset="100%" stop-color="#cfe9f7"/>
+    </linearGradient>
+    <linearGradient id="navyBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b2247"/>
+      <stop offset="100%" stop-color="#07152e"/>
+    </linearGradient>
+    <linearGradient id="lemonGlow" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fff36e"/>
+      <stop offset="100%" stop-color="#f5e642"/>
+    </linearGradient>
+    <radialGradient id="orbShell" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.95"/>
+      <stop offset="48%" stop-color="#9ad4f0" stop-opacity="0.88"/>
+      <stop offset="85%" stop-color="#f5e642" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#0a1e3d" stop-opacity="0.95"/>
+    </radialGradient>
+    <filter id="cardShadow" x="-15%" y="-15%" width="140%" height="150%">
+      <feDropShadow dx="0" dy="14" stdDeviation="12" flood-color="#040d1e" flood-opacity="0.28"/>
+    </filter>
+    <filter id="softGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="14" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <clipPath id="roundedFrame">
+      <rect x="0" y="0" width="1200" height="420" rx="24"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#roundedFrame)">
+    <!-- Top 50%: Glacier Blue & Lemon -->
+    <rect x="0" y="0" width="1200" height="222" fill="url(#glacierBg)"/>
+    <!-- Subtle architectural grid on glacier half -->
+    <g stroke="#0a1e3d" stroke-opacity="0.06" stroke-width="1">
+      <path d="M0 55 H1200 M0 110 H1200 M0 165 H1200"/>
+      <path d="M120 0 V222 M240 0 V222 M360 0 V222 M480 0 V222 M600 0 V222 M720 0 V222 M840 0 V222 M960 0 V222 M1080 0 V222"/>
+    </g>
+    <circle cx="970" cy="70" r="145" fill="#f5e642" opacity="0.26"/>
+
+    <!-- Bottom 50%: Navy & Lemon -->
+    <rect x="0" y="222" width="1200" height="198" fill="url(#navyBg)"/>
+    <rect x="0" y="220" width="1200" height="5" fill="url(#lemonGlow)"/>
+    <circle cx="190" cy="360" r="150" fill="#17386b" opacity="0.45"/>
+    <circle cx="1060" cy="340" r="120" fill="#f5e642" opacity="0.1"/>
+
+    <!-- Left Typography & 3D Brand Mark -->
+    <g transform="translate(62, 42)">
+      <!-- 3D Extruded Compass Tile -->
+      <rect x="0" y="6" width="44" height="44" rx="11" fill="#bcae17"/>
+      <rect x="0" y="0" width="44" height="44" rx="11" fill="#f5e642" stroke="#0a1e3d" stroke-width="2"/>
+      <polygon points="22,8 28,22 22,36 16,22" fill="#0a1e3d"/>
+      <circle cx="22" cy="22" r="3" fill="#f5e642"/>
+
+      <text x="60" y="21" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13" font-weight="800" letter-spacing="3.2" fill="#0a1e3d">
+        GYANOMIRAI · ज्ञान · 未来
+      </text>
+      <text x="60" y="41" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12" font-weight="600" letter-spacing="1.4" fill="#355278">
+        KNOWLEDGE SHAPING THE FUTURE
+      </text>
+    </g>
+
+    <!-- Main Split Title -->
+    <g transform="translate(62, 146)">
+      <text x="0" y="0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="56" font-weight="800" letter-spacing="-1.6" fill="#0a1e3d">
+        Your future,
+      </text>
+      <!-- Highlighted Lemon Bar -->
+      <rect x="0" y="24" width="346" height="36" rx="6" fill="#f5e642"/>
+      <text x="8" y="53" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="44" font-weight="700" fill="#0a1e3d">
+        thoughtfully built.
+      </text>
+    </g>
+
+    <!-- Lower Navy Tagline + 3D Pill Metrics -->
+    <g transform="translate(62, 266)">
+      <text x="0" y="0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="17" font-weight="500" fill="#d5e9fa">
+        Deterministic skill-gap analysis, adaptive 4-phase roadmaps &amp; cloud persistence.
+      </text>
+
+      <!-- 3D Extruded CTA Pill 1 -->
+      <g transform="translate(0, 26)" filter="url(#cardShadow)">
+        <rect x="0" y="5" width="166" height="44" rx="10" fill="#bcae17"/>
+        <rect x="0" y="0" width="166" height="44" rx="10" fill="#f5e642"/>
+        <text x="20" y="27" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="800" fill="#0a1e3d">
+          18 CAREER PATHS
+        </text>
+      </g>
+
+      <!-- 3D Extruded CTA Pill 2 -->
+      <g transform="translate(182, 26)" filter="url(#cardShadow)">
+        <rect x="0" y="5" width="162" height="44" rx="10" fill="#0d2954"/>
+        <rect x="0" y="0" width="162" height="44" rx="10" fill="#14356b" stroke="#f5e642" stroke-width="1.5"/>
+        <text x="20" y="27" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#f5e642">
+          34 MAPPED SKILLS
+        </text>
+      </g>
+
+      <!-- 3D Extruded CTA Pill 3 -->
+      <g transform="translate(360, 26)" filter="url(#cardShadow)">
+        <rect x="0" y="5" width="174" height="44" rx="10" fill="#0e4a4d"/>
+        <rect x="0" y="0" width="174" height="44" rx="10" fill="#ffffff"/>
+        <text x="19" y="27" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="800" fill="#0a1e3d">
+          POSTGRESQL + RLS
+        </text>
+      </g>
+    </g>
+
+    <!-- Right Interactive 3D Orb & Floating Metric Tiles -->
+    <g transform="translate(915, 210)">
+      <!-- Ambient float group -->
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0,-8; 0,8; 0,-8" dur="6s" repeatCount="indefinite"/>
+
+        <!-- Outer Halo -->
+        <circle cx="0" cy="0" r="144" fill="#f5e642" opacity="0.14" filter="url(#softGlow)"/>
+
+        <!-- Tilted Orbital Ring 1 -->
+        <ellipse cx="0" cy="0" rx="154" ry="52" fill="none" stroke="#0a1e3d" stroke-width="3" stroke-dasharray="10 8" transform="rotate(-22)">
+          <animateTransform attributeName="transform" type="rotate" from="-22 0 0" to="338 0 0" dur="22s" repeatCount="indefinite"/>
+        </ellipse>
+
+        <!-- Tilted Orbital Ring 2 -->
+        <ellipse cx="0" cy="0" rx="132" ry="44" fill="none" stroke="#f5e642" stroke-width="2.5" transform="rotate(28)">
+          <animateTransform attributeName="transform" type="rotate" from="28 0 0" to="-332 0 0" dur="16s" repeatCount="indefinite"/>
+        </ellipse>
+
+        <!-- Main 3D Glass Sphere -->
+        <circle cx="0" cy="0" r="96" fill="url(#orbShell)" stroke="#0a1e3d" stroke-width="2.5" filter="url(#cardShadow)"/>
+        <ellipse cx="-28" cy="-34" rx="34" ry="20" fill="#ffffff" opacity="0.65" transform="rotate(-26 -28 -34)"/>
+
+        <!-- Inner Rotated Diamond Facet -->
+        <rect x="-34" y="-34" width="68" height="68" rx="14" fill="#f5e642" fill-opacity="0.88" stroke="#0a1e3d" stroke-width="2.5" transform="rotate(45)">
+          <animateTransform attributeName="transform" type="rotate" values="45; 57; 45" dur="5s" repeatCount="indefinite"/>
+        </rect>
+        <circle cx="0" cy="0" r="16" fill="#0a1e3d" stroke="#ffffff" stroke-width="2.5"/>
+      </g>
+
+      <!-- Floating 3D Tile Top-Right (White/Glacier + Lemon Edge) -->
+      <g transform="translate(86, -138)" filter="url(#cardShadow)">
+        <animateTransform attributeName="transform" type="translate" values="86,-138; 86,-148; 86,-138" dur="4.8s" repeatCount="indefinite"/>
+        <rect x="0" y="6" width="136" height="72" rx="14" fill="#f5e642"/>
+        <rect x="0" y="0" width="136" height="72" rx="14" fill="#ffffff" stroke="#0a1e3d" stroke-width="2"/>
+        <text x="16" y="34" font-family="ui-monospace, monospace" font-size="24" font-weight="800" fill="#0a1e3d">100%</text>
+        <text x="16" y="55" font-family="system-ui, sans-serif" font-size="11" font-weight="700" fill="#355278">DETERMINISTIC</text>
+      </g>
+
+      <!-- Floating 3D Tile Mid-Left (Lemon + Navy Edge) -->
+      <g transform="translate(-228, -26)" filter="url(#cardShadow)">
+        <animateTransform attributeName="transform" type="translate" values="-228,-26; -228,-16; -228,-26" dur="5.4s" repeatCount="indefinite"/>
+        <rect x="0" y="6" width="136" height="72" rx="14" fill="#0a1e3d"/>
+        <rect x="0" y="0" width="136" height="72" rx="14" fill="#f5e642" stroke="#0a1e3d" stroke-width="2"/>
+        <text x="16" y="34" font-family="ui-monospace, monospace" font-size="24" font-weight="800" fill="#0a1e3d">04</text>
+        <text x="16" y="55" font-family="system-ui, sans-serif" font-size="11" font-weight="700" fill="#0a1e3d">ROADMAP PHASES</text>
+      </g>
+
+      <!-- Floating 3D Tile Bottom-Right (Navy + Lemon Edge) -->
+      <g transform="translate(76, 76)" filter="url(#cardShadow)">
+        <animateTransform attributeName="transform" type="translate" values="76,76; 76,66; 76,76" dur="5.8s" repeatCount="indefinite"/>
+        <rect x="0" y="6" width="144" height="72" rx="14" fill="#f5e642"/>
+        <rect x="0" y="0" width="144" height="72" rx="14" fill="#0a1e3d" stroke="#f5e642" stroke-width="2"/>
+        <text x="16" y="34" font-family="ui-monospace, monospace" font-size="24" font-weight="800" fill="#f5e642">3D UI</text>
+        <text x="16" y="55" font-family="system-ui, sans-serif" font-size="11" font-weight="700" fill="#d6ecf9">CUSTOM RETICLE</text>
+      </g>
+
+      <!-- Animated Custom Diamond Cursor Reticle -->
+      <g transform="translate(45, -45)">
+        <animateTransform attributeName="transform" type="translate" values="45,-45; 108,-98; -138,10; 45,-45" dur="9s" repeatCount="indefinite"/>
+        <rect x="-13" y="-13" width="26" height="26" rx="5" fill="#f5e642" fill-opacity="0.22" stroke="#0a1e3d" stroke-width="2" transform="rotate(45)"/>
+        <rect x="-4" y="-4" width="8" height="8" rx="1.5" fill="#f5e642" stroke="#0a1e3d" stroke-width="1.5" transform="rotate(45)"/>
+      </g>
+    </g>
+  </g>
+</svg>

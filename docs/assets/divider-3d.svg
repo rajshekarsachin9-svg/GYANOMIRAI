@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 28" width="1200" height="28" role="presentation">
+  <defs>
+    <linearGradient id="ribbon" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#e6f4fb"/>
+      <stop offset="22%" stop-color="#f5e642"/>
+      <stop offset="44%" stop-color="#0a1e3d"/>
+      <stop offset="66%" stop-color="#0d3b3e"/>
+      <stop offset="84%" stop-color="#ff6b1a"/>
+      <stop offset="100%" stop-color="#f472d0"/>
+    </linearGradient>
+  </defs>
+  <rect x="0" y="11" width="1200" height="6" rx="3" fill="url(#ribbon)" opacity="0.9"/>
+  <rect x="0" y="11" width="120" height="6" rx="3" fill="#ffffff" opacity="0.75">
+    <animate attributeName="x" values="-120;1200" dur="4.2s" repeatCount="indefinite"/>
+  </rect>
+</svg>
